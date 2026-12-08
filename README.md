@@ -228,7 +228,8 @@ nano email_multiple_helper.py
 
 and then add your desired email to the list shown in the red box below:
 
-<img width="602" height="160" alt="image" src="https://github.com/user-attachments/assets/a233a948-7e1f-4899-a2a8-1f43c9cbfab5" />
+<img width="602" height="160" alt="image" src="https://github.com/user-attachments/assets/263996e2-c6d8-41e6-8fdf-604a846432d7" />
+
 
 The "EMAIL_PASSWORD" variable isn't the regular password to an email account. You must create a second password called an app password, which can be created for any google account, as long as it has two factor authentication enabled.
 
